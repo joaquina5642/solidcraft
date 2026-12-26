@@ -1823,7 +1823,7 @@ fn a_value_box_changes_what_its_choice_shows() {
 
     // The active configuration comes ticked; Big Variant is ticked as well.
     open(&mut h);
-    give_to(&mut h, "This Configuration", "Specify Configurations...");
+    give_to(&mut h, "This Configuration", "Specify Configurations…");
     h.step(&json!({"widget":"Big Variant"})).unwrap();
     h.frames(3);
     assert!(crate::dim_view::editing(), "ticking keeps the box open");
